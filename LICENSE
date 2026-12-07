@@ -2,6 +2,39 @@ MIT License
 
 Copyright (c) 2026 qinzinwa
 
+================================================================================
+适用范围 / Scope of this License
+================================================================================
+
+本许可证（MIT）仅适用于本仓库中的**源代码**部分，即：
+
+    naiwa_cursor_gui.py
+    curkit.py
+    build_exe.py
+    make_anim_assets.py
+    make_icon.py
+    启动GUI.cmd
+
+以及本项目自行绘制的启动动画素材：
+
+    assets/void_bg.png
+    assets/vignette.png
+
+**本许可证不适用于**下列第三方素材，它们各自的权利归原作者所有：
+
+    *.cur                       （17 种 Windows 鼠标光标文件）
+    cursor_assets/              （光标设计母版）
+    assets/frog_00..05.png       （由上游母版加工而成，奶蛙形象著作权同上）
+
+上述素材来自上游项目 https://github.com/65636/naiwa-cursor/ ，
+上游未标注许可协议，著作权状态无法确认。
+其来源、归属与使用声明详见 [CREDITS.md](CREDITS.md)。
+
+若你并非上述素材的著作权人，请勿对它们主张任何授权；
+如权利人认为不妥，请联系移除：it@0z.hk
+
+================================================================================
+
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
 in the Software without restriction, including without limitation the rights

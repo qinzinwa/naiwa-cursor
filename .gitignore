@@ -1,0 +1,12 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# PyInstaller
+build/
+build_dbg/
+dist/
+dist_dbg/
+
+# 打包中间产物
+*.spec
